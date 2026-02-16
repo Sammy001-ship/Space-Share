@@ -1,0 +1,7 @@
+{
+  "name": "SpaceShare - Modern Storage Marketplace",
+  "description": "A comprehensive peer-to-peer storage rental platform allowing users to monetize extra space or find affordable local storage solutions with AI-powered search recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
